@@ -1,0 +1,14 @@
+# secrets — never, under any circumstances
+config.php
+.env
+*.key
+
+# machine-specific junk
+node_modules/
+.DS_Store
+Thumbs.db
+
+# student data
+*.sql
+uploads/
+exports/
